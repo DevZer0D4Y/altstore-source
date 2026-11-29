@@ -8,13 +8,48 @@
   "tintColor": "#2F6FEB",
   "sourceURL": "https://devzer0d4y.github.io/altstore-source/apps.json",
   "featuredApps": [
+    "com.devz.halo3",
     "com.devz.berserk",
     "net.oxog.phonebox.deskpanel",
     "org.nxnative.0100a3f00c536000",
-    "com.devz.ut04",
-    "com.devz.beatsaber"
+    "com.devz.ut04"
   ],
   "apps": [
+    {
+      "name": "Halo 3",
+      "bundleIdentifier": "com.devz.halo3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Halo 3 on iPhone/iPad: iOS port of halo-3-recomp (bring your own game files)",
+      "localizedDescription": "Halo 3 on iPhone/iPad: iOS port of halo-3-recomp (bring your own game files)\n\nSource code, game-file requirements and instructions: https://github.com/DevZer0D4Y/Halo3-iOS",
+      "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.halo3-242caefa56e7.png",
+      "tintColor": "#B77835",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "21",
+          "marketingVersion": "Halo 3 iOS 0.1.0",
+          "date": "2026-11-29T06:58:21Z",
+          "localizedDescription": "Halo 3 on iPhone and iPad, built on halo-3-recomp (https://github.com/george0815/halo-3-recomp) (static recompilation of the Xbox 360 game).\n\n**No game files are included.** You need your own copy of Halo 3 for Xbox 360, dumped from your own disc. See docs/DUMPING.md (https://github.com/DevZer0D4Y/Halo3-iOS/blob/ios/docs/DUMPING.md).\n\n## Requirements\n- iPhone or iPad on **iOS 17 or later**, with plenty of free space (the game files are about 5 GB). Tested on an iPhone 16 Pro Max.\n- A sideloading app: ESign, AltStore, SideStore or Sideloadly.\n- Your own dump of **Halo 3, Europe/Canada disc**, with no title update. This IPA was built from that disc's `default.xex`, SHA-1 `4b2413dc59781982469292c9a08cf13f0528a341`. Other discs and versions are untested and may not start.\n\n## Install tutorial\n\n### 1. Install the IPA\nDownload `Halo3.ipa` below and sign it with your sideloading app. The signature must keep the app's two entitlements, **extended virtual addressing** and **increased memory limit**: the game needs a 4 GB address space and won't start without them.\n\n### 2. Open the app once\nLaunch Halo 3. With no game files it shows *\"Copy your own Halo 3 files into this app's folder\"*. That's expected: the app has now created its folder. Close it.\n\n### 3. Get the files from your disc\nYou need the disc's contents as plain files. From an ISO of your disc, on a Mac or PC with Python 3:\n\n```sh\ngit clone https://github.com/DevZer0D4Y/Halo3-iOS\npython3 Halo3-iOS/tools/xdvdfs_extract.py \"Halo 3.iso\" Halo3-files\n```\n\n`extract-xiso` and `xdvdfs` work too. If you copied the disc with a modded console (Aurora/FSD, XeXMenu), you already have the files.\n\n### 4. Arrange them like this\n`default.xex` goes at the **top** of the app's folder. **Everything else from the disc goes inside a folder named `game`:**\n\n```\nHalo 3            (the app's folder)\n├── default.xex\n└── game/\n    ├── maps/\n    ├── bink/\n    ├── waves/\n    ├── WaveShell-Xbox.dll\n    └── WavesLibDLL.dll\n```\n\nDon't add a `default_patched.xex` or any title update files: the app would load them instead, and this build doesn't match them.\n\n### 5. Copy them to the iPhone\nPick one:\n- **Mac:** connect the iPhone, open it in **Finder** → **Files** tab, and drag `default.xex` and the `game` folder onto **Halo 3**.\n- **Windows:** in the **Apple Devices** app (or iTunes) → your iPhone → **Files** / **File Sharing** → **Halo 3** → add `default.xex` and the `game` folder.\n- **On the iPhone:** put the files on a USB drive or in iCloud Drive, then in the **Files** app copy them into **On My iPhone → Halo 3**.\n\nThe copy is about 5 GB, so give it a few minutes.\n\n### 6. Play\nOpen Halo 3. The first launch after an install says *\"Preparing shaders\"* for a moment, then the game starts. Later launches are quicker.\n\n**Troubleshooting**\n- *\"Copy your own Halo 3 files…\"* still appears: `default.xex` isn't at the top of the folder, or `game/maps` is missing (often an extra folder level, such as `game/Halo3-files/maps`).\n- The app closes right away: check that the signature kept both entitlements, and that the disc is the Europe/Canada version.\n- Each run writes `h3recomp.log` into the app's folder: attach it to bug reports.\n\n## Features\n- Metal renderer with Xbox 360 EDRAM emulation tuned for Apple GPUs, shaders prepared ahead of time\n- 30 fps, like the console\n- On-screen gamepad; physical controllers with five layouts (**hold L3 + R3** for a second to switch: standard, A/B + X/Y swapped, bumpers and triggers swapped, both, sticks swapped)\n- **Automatic saving**: every campaign checkpoint goes into *Resume Solo Game*, so progress survives iOS closing the app. Continue with **Resume Solo Game**; starting a new campaign replaces it, as on the console.\n\n## Known issues\nSome graphical glitches remain on iPhone. They come from translating the Xbox 360's GPU to Apple's, not from the game, and they don't affect saving or progress:\n- **Lighting patches on faces and objects.** Halo 3 lights characters in a second pass that only draws where its depth exactly matches the first pass. The Xbox 360 guarantees bit-identical depth; Apple's GPU compiler and floating-point hardware can't promise that, so some triangles lose their lighting. Strict vertex math and a depth tolerance reduce it, but a bit-exact match can't be guaranteed on every GPU and iOS version.\n- **Square artifacts in a few cutscenes.** The 360's on-chip EDRAM is emulated on top of Apple's tile-based GPUs, and newer chips (A15 / M2 and later) handle compressed 32×32 tiles differently.\n- **Forge.** Objects can look unlit or flicker for a moment while a new shader is built.\n\n## Building it yourself\n`tools/recompile.sh` on a Mac with your own `default.xex` in `private/`, then `ios/build.sh`. See ios/README.md (https://github.com/DevZer0D4Y/Halo3-iOS/blob/ios/ios/README.md).",
+          "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
+          "size": 15250976,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-11-29T06:58:21Z",
+      "versionDescription": "Halo 3 on iPhone and iPad, built on halo-3-recomp (https://github.com/george0815/halo-3-recomp) (static recompilation of the Xbox 360 game).\n\n**No game files are included.** You need your own copy of Halo 3 for Xbox 360, dumped from your own disc. See docs/DUMPING.md (https://github.com/DevZer0D4Y/Halo3-iOS/blob/ios/docs/DUMPING.md).\n\n## Requirements\n- iPhone or iPad on **iOS 17 or later**, with plenty of free space (the game files are about 5 GB). Tested on an iPhone 16 Pro Max.\n- A sideloading app: ESign, AltStore, SideStore or Sideloadly.\n- Your own dump of **Halo 3, Europe/Canada disc**, with no title update. This IPA was built from that disc's `default.xex`, SHA-1 `4b2413dc59781982469292c9a08cf13f0528a341`. Other discs and versions are untested and may not start.\n\n## Install tutorial\n\n### 1. Install the IPA\nDownload `Halo3.ipa` below and sign it with your sideloading app. The signature must keep the app's two entitlements, **extended virtual addressing** and **increased memory limit**: the game needs a 4 GB address space and won't start without them.\n\n### 2. Open the app once\nLaunch Halo 3. With no game files it shows *\"Copy your own Halo 3 files into this app's folder\"*. That's expected: the app has now created its folder. Close it.\n\n### 3. Get the files from your disc\nYou need the disc's contents as plain files. From an ISO of your disc, on a Mac or PC with Python 3:\n\n```sh\ngit clone https://github.com/DevZer0D4Y/Halo3-iOS\npython3 Halo3-iOS/tools/xdvdfs_extract.py \"Halo 3.iso\" Halo3-files\n```\n\n`extract-xiso` and `xdvdfs` work too. If you copied the disc with a modded console (Aurora/FSD, XeXMenu), you already have the files.\n\n### 4. Arrange them like this\n`default.xex` goes at the **top** of the app's folder. **Everything else from the disc goes inside a folder named `game`:**\n\n```\nHalo 3            (the app's folder)\n├── default.xex\n└── game/\n    ├── maps/\n    ├── bink/\n    ├── waves/\n    ├── WaveShell-Xbox.dll\n    └── WavesLibDLL.dll\n```\n\nDon't add a `default_patched.xex` or any title update files: the app would load them instead, and this build doesn't match them.\n\n### 5. Copy them to the iPhone\nPick one:\n- **Mac:** connect the iPhone, open it in **Finder** → **Files** tab, and drag `default.xex` and the `game` folder onto **Halo 3**.\n- **Windows:** in the **Apple Devices** app (or iTunes) → your iPhone → **Files** / **File Sharing** → **Halo 3** → add `default.xex` and the `game` folder.\n- **On the iPhone:** put the files on a USB drive or in iCloud Drive, then in the **Files** app copy them into **On My iPhone → Halo 3**.\n\nThe copy is about 5 GB, so give it a few minutes.\n\n### 6. Play\nOpen Halo 3. The first launch after an install says *\"Preparing shaders\"* for a moment, then the game starts. Later launches are quicker.\n\n**Troubleshooting**\n- *\"Copy your own Halo 3 files…\"* still appears: `default.xex` isn't at the top of the folder, or `game/maps` is missing (often an extra folder level, such as `game/Halo3-files/maps`).\n- The app closes right away: check that the signature kept both entitlements, and that the disc is the Europe/Canada version.\n- Each run writes `h3recomp.log` into the app's folder: attach it to bug reports.\n\n## Features\n- Metal renderer with Xbox 360 EDRAM emulation tuned for Apple GPUs, shaders prepared ahead of time\n- 30 fps, like the console\n- On-screen gamepad; physical controllers with five layouts (**hold L3 + R3** for a second to switch: standard, A/B + X/Y swapped, bumpers and triggers swapped, both, sticks swapped)\n- **Automatic saving**: every campaign checkpoint goes into *Resume Solo Game*, so progress survives iOS closing the app. Continue with **Resume Solo Game**; starting a new campaign replaces it, as on the console.\n\n## Known issues\nSome graphical glitches remain on iPhone. They come from translating the Xbox 360's GPU to Apple's, not from the game, and they don't affect saving or progress:\n- **Lighting patches on faces and objects.** Halo 3 lights characters in a second pass that only draws where its depth exactly matches the first pass. The Xbox 360 guarantees bit-identical depth; Apple's GPU compiler and floating-point hardware can't promise that, so some triangles lose their lighting. Strict vertex math and a depth tolerance reduce it, but a bit-exact match can't be guaranteed on every GPU and iOS version.\n- **Square artifacts in a few cutscenes.** The 360's on-chip EDRAM is emulated on top of Apple's tile-based GPUs, and newer chips (A15 / M2 and later) handle compressed 32×32 tiles differently.\n- **Forge.** Objects can look unlit or flicker for a moment while a new shader is built.\n\n## Building it yourself\n`tools/recompile.sh` on a Mac with your own `default.xex` in `private/`, then `ios/build.sh`. See ios/README.md (https://github.com/DevZer0D4Y/Halo3-iOS/blob/ios/ios/README.md).",
+      "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
+      "size": 15250976
+    },
     {
       "name": "Berserk",
       "bundleIdentifier": "com.devz.berserk",
@@ -1455,6 +1490,16 @@
   ],
   "news": [
     {
+      "title": "Halo 3 Halo 3 iOS 0.1.0",
+      "identifier": "release-Halo3-iOS-ios-v0.1.0",
+      "caption": "Halo 3 on iPhone and iPad, built on halo-3-recomp (https://github.com/george0815/halo-3-recomp) (static recompilation of the Xbox 360 game).",
+      "date": "2026-11-29T06:58:21Z",
+      "url": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/tag/ios-v0.1.0",
+      "appID": "com.devz.halo3",
+      "notify": false,
+      "tintColor": "#B77835"
+    },
+    {
       "title": "Berserk Berserk for iOS 1.0.0",
       "identifier": "release-Berserk-iOS-v1.0.0",
       "caption": "Native iPhone and iPad port of Berserk: Millennium Falcon Hen Seima Senki no Shou (PS2, SLPM-65688). The game's code runs as compiled ARM64:",
@@ -1643,16 +1688,6 @@
       "appID": "com.devz.umk3",
       "notify": false,
       "tintColor": "#C36810"
-    },
-    {
-      "title": "Sonic (2006) Sonic (2006) — Sonic '06 Mod Manager patches, build 1.0.11",
-      "identifier": "release-MarathonRecompilediOS-ios-2026-10-16-c",
-      "caption": "Build 1.0.11. Install over the existing Sonic (2006) app and keep the bundle ID com.devz.sonic2006. The IPA is unsigned and contains no game",
-      "date": "2026-10-16T17:57:34Z",
-      "url": "https://github.com/DevZer0D4Y/MarathonRecompilediOS/releases/tag/ios-2026-10-16-c",
-      "appID": "com.devz.sonic2006",
-      "notify": false,
-      "tintColor": "#304278"
     }
   ]
 }
