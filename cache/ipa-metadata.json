@@ -1258,5 +1258,23 @@
       "NSBluetoothAlwaysUsageDescription": "Find wireless gamepads so you can play with a controller."
     },
     "version": "1.0.0"
+  },
+  "807439442:2026-11-29T07:01:42Z:15250976": {
+    "buildVersion": "21",
+    "bundleIdentifier": "com.devz.halo3",
+    "cacheVersion": 4,
+    "entitlements": [
+      "com.apple.developer.kernel.extended-virtual-addressing",
+      "com.apple.developer.kernel.increased-memory-limit"
+    ],
+    "icon": {
+      "file": "com.devz.halo3-242caefa56e7.png",
+      "tint": "#B77835",
+      "width": 180
+    },
+    "minOSVersion": "17.0",
+    "name": "Halo 3",
+    "privacy": {},
+    "version": "0.1.0"
   }
 }
