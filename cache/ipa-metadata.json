@@ -1276,5 +1276,23 @@
     "name": "Halo 3",
     "privacy": {},
     "version": "0.1.0"
+  },
+  "812236729:2026-11-30T10:37:39Z:34867894": {
+    "buildVersion": "3",
+    "bundleIdentifier": "com.devz.mcxone",
+    "cacheVersion": 4,
+    "entitlements": [
+      "com.apple.developer.kernel.extended-virtual-addressing",
+      "com.apple.developer.kernel.increased-memory-limit"
+    ],
+    "icon": {
+      "file": "com.devz.mcxone-afedd87f5c36.png",
+      "tint": "#6C9775",
+      "width": 152
+    },
+    "minOSVersion": "16.4",
+    "name": "MCXONE",
+    "privacy": {},
+    "version": "0.1"
   }
 }

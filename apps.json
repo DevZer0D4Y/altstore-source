@@ -8,13 +8,48 @@
   "tintColor": "#2F6FEB",
   "sourceURL": "https://devzer0d4y.github.io/altstore-source/apps.json",
   "featuredApps": [
+    "com.devz.mcxone",
     "com.devz.halo3",
     "com.devz.berserk",
     "net.oxog.phonebox.deskpanel",
-    "org.nxnative.0100a3f00c536000",
-    "com.devz.ut04"
+    "org.nxnative.0100a3f00c536000"
   ],
   "apps": [
+    {
+      "name": "MCXONE",
+      "bundleIdentifier": "com.devz.mcxone",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One Edition. Bring your own game files; none incl",
+      "localizedDescription": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One Edition. Bring your own game files; none included.\n\nSource code, game-file requirements and instructions: https://github.com/DevZer0D4Y/MCXONE-iOS",
+      "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.mcxone-afedd87f5c36.png",
+      "tintColor": "#6C9775",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "3",
+          "marketingVersion": "MCXONE v0.1",
+          "date": "2026-11-30T10:32:16Z",
+          "localizedDescription": "First public **source release**. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your own copy.\n\n### Build with your own game files\n1. On a Mac with Xcode: `pip install capstone==5.0.7`\n2. Copy `ucrtbase`, `msvcp140`, `vcruntime140`, `vcruntime140_1`, `concrt140` and `vccorlib140` (`.dll`) from your Windows `System32` into `recomp/sysdlls/`\n3. `MOUNT=\"/absolute/path/to/Mount\" sh recomp/build_ios.sh`\n4. The app is `build-xr/ios/MCXONE.ipa`. It is for your own devices; don't share it.\n\n### Tutorial: you have your IPA, now what?\nThis release has no IPA to download. These steps start from the `MCXONE.ipa` you built above.\n\n**1. Install it**\n- Sign and install the IPA with your usual sideloading tool, such as AltStore, SideStore or Sideloadly.\n- Keep the *Increased Memory Limit* and *Extended Virtual Addressing* entitlements if your certificate allows them.\n- If iOS asks, trust your certificate in **Settings > General > VPN & Device Management**, and turn on **Settings > Privacy & Security > Developer Mode**.\n\n**2. Open it once**\n- \"Game files not found\" is expected. The app creates its `Mount` folder. Close the app.\n\n**3. Copy your game files**\n- Put your own `Mount` folder on the device (USB drive, cloud storage or file sharing from a computer).\n- In **Files**, copy everything inside it to **On My iPhone (or iPad) > MCXONE > Mount**:\n\n```\nMCXONE/\n  Mount/\n    Minecraft.Client.exe    <- here, not in Mount/Mount\n    mssdurango.dll\n    Miles/  Common/  Durango/  Sound/  Tutorial/  DLC/  ...\n  userdata/                 <- saves and settings, made by the app\n  mcxr.log                  <- log of the last run\n```\n\n- Wait for the copy to finish. Use the same game files you built from.\n\n**4. Play**\n- Open the app again. It starts in **Menu pad** mode; tap **Play touch** for gameplay controls, or connect a controller.\n\n**If it doesn't work**\n- Still \"Game files not found\": check for a nested `Mount/Mount` folder.\n- Crash or black screen: check that the copy finished, then read `MCXONE/mcxr.log`.\n- Updating: install over the existing app. Deleting the app deletes your saves; back up `userdata` first.\n\n### Included\n- Touch controls: Menu pad and gameplay layouts, plus physical controller support\n- Fit and Fill display modes\n- iPhone and iPad, iOS / iPadOS 16.4 or later\n\nThe README (https://github.com/DevZer0D4Y/MCXONE-iOS#readme) has the full guide and troubleshooting.",
+          "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+          "size": 34867894,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {}
+      },
+      "version": "0.1",
+      "versionDate": "2026-11-30T10:32:16Z",
+      "versionDescription": "First public **source release**. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your own copy.\n\n### Build with your own game files\n1. On a Mac with Xcode: `pip install capstone==5.0.7`\n2. Copy `ucrtbase`, `msvcp140`, `vcruntime140`, `vcruntime140_1`, `concrt140` and `vccorlib140` (`.dll`) from your Windows `System32` into `recomp/sysdlls/`\n3. `MOUNT=\"/absolute/path/to/Mount\" sh recomp/build_ios.sh`\n4. The app is `build-xr/ios/MCXONE.ipa`. It is for your own devices; don't share it.\n\n### Tutorial: you have your IPA, now what?\nThis release has no IPA to download. These steps start from the `MCXONE.ipa` you built above.\n\n**1. Install it**\n- Sign and install the IPA with your usual sideloading tool, such as AltStore, SideStore or Sideloadly.\n- Keep the *Increased Memory Limit* and *Extended Virtual Addressing* entitlements if your certificate allows them.\n- If iOS asks, trust your certificate in **Settings > General > VPN & Device Management**, and turn on **Settings > Privacy & Security > Developer Mode**.\n\n**2. Open it once**\n- \"Game files not found\" is expected. The app creates its `Mount` folder. Close the app.\n\n**3. Copy your game files**\n- Put your own `Mount` folder on the device (USB drive, cloud storage or file sharing from a computer).\n- In **Files**, copy everything inside it to **On My iPhone (or iPad) > MCXONE > Mount**:\n\n```\nMCXONE/\n  Mount/\n    Minecraft.Client.exe    <- here, not in Mount/Mount\n    mssdurango.dll\n    Miles/  Common/  Durango/  Sound/  Tutorial/  DLC/  ...\n  userdata/                 <- saves and settings, made by the app\n  mcxr.log                  <- log of the last run\n```\n\n- Wait for the copy to finish. Use the same game files you built from.\n\n**4. Play**\n- Open the app again. It starts in **Menu pad** mode; tap **Play touch** for gameplay controls, or connect a controller.\n\n**If it doesn't work**\n- Still \"Game files not found\": check for a nested `Mount/Mount` folder.\n- Crash or black screen: check that the copy finished, then read `MCXONE/mcxr.log`.\n- Updating: install over the existing app. Deleting the app deletes your saves; back up `userdata` first.\n\n### Included\n- Touch controls: Menu pad and gameplay layouts, plus physical controller support\n- Fit and Fill display modes\n- iPhone and iPad, iOS / iPadOS 16.4 or later\n\nThe README (https://github.com/DevZer0D4Y/MCXONE-iOS#readme) has the full guide and troubleshooting.",
+      "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+      "size": 34867894
+    },
     {
       "name": "Halo 3",
       "bundleIdentifier": "com.devz.halo3",
@@ -1490,6 +1525,16 @@
   ],
   "news": [
     {
+      "title": "MCXONE MCXONE v0.1",
+      "identifier": "release-MCXONE-iOS-v0.1",
+      "caption": "First public source release. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your o",
+      "date": "2026-11-30T10:32:16Z",
+      "url": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/tag/v0.1",
+      "appID": "com.devz.mcxone",
+      "notify": false,
+      "tintColor": "#6C9775"
+    },
+    {
       "title": "Halo 3 Halo 3 iOS 0.1.0",
       "identifier": "release-Halo3-iOS-ios-v0.1.0",
       "caption": "Halo 3 on iPhone and iPad, built on halo-3-recomp (https://github.com/george0815/halo-3-recomp) (static recompilation of the Xbox 360 game).",
@@ -1678,16 +1723,6 @@
       "appID": "com.devz.thps2",
       "notify": false,
       "tintColor": "#687185"
-    },
-    {
-      "title": "Ultimate Mortal Kombat 3 NativePorts 0.4.6 — Arcade Showtime, iPhone speed and audio",
-      "identifier": "release-NativePorts-v0.4.6",
-      "caption": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip a",
-      "date": "2026-10-19T18:51:27Z",
-      "url": "https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6",
-      "appID": "com.devz.umk3",
-      "notify": false,
-      "tintColor": "#C36810"
     }
   ]
 }

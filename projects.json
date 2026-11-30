@@ -1,7 +1,31 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-11-30T10:20:29.294951Z",
+  "generated": "2026-11-30T23:33:50.505575Z",
   "projects": [
+    {
+      "repo": "MCXONE-iOS",
+      "url": "https://github.com/DevZer0D4Y/MCXONE-iOS",
+      "description": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One Edition. Bring your own game files; none included.",
+      "language": "C",
+      "topics": [],
+      "fork": false,
+      "parent": null,
+      "created": "2026-11-30T10:32:08Z",
+      "firstRelease": "2026-11-30T10:32:16Z",
+      "latestRelease": {
+        "tag": "v0.1",
+        "name": "MCXONE v0.1",
+        "date": "2026-11-30T10:32:16Z",
+        "url": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/tag/v0.1"
+      },
+      "released": "2026-11-30T10:32:16Z",
+      "app": {
+        "name": "MCXONE",
+        "bundleIdentifier": "com.devz.mcxone",
+        "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.mcxone-afedd87f5c36.png",
+        "tintColor": "#6C9775"
+      }
+    },
     {
       "repo": "Halo3-iOS",
       "url": "https://github.com/DevZer0D4Y/Halo3-iOS",
