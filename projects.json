@@ -1,7 +1,24 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-11-30T23:33:50.505575Z",
+  "generated": "2026-12-01T14:46:49.916132Z",
   "projects": [
+    {
+      "repo": "PSWloader-InternalSSD",
+      "url": "https://github.com/DevZer0D4Y/PSWloader-InternalSSD",
+      "description": "Native Windows 11 on PS5",
+      "language": null,
+      "topics": [],
+      "fork": true,
+      "parent": {
+        "name": "mr-Native/PSWloader",
+        "url": "https://github.com/mr-Native/PSWloader"
+      },
+      "created": "2026-12-01T09:22:11Z",
+      "firstRelease": null,
+      "latestRelease": null,
+      "released": "2026-12-01T09:22:11Z",
+      "app": null
+    },
     {
       "repo": "MCXONE-iOS",
       "url": "https://github.com/DevZer0D4Y/MCXONE-iOS",
