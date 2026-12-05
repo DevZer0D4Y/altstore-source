@@ -1294,5 +1294,20 @@
     "name": "MCXONE",
     "privacy": {},
     "version": "0.1"
+  },
+  "836622031:2026-12-05T12:34:06Z:32796293": {
+    "buildVersion": "202612041432",
+    "bundleIdentifier": "com.devz.infamous2",
+    "cacheVersion": 4,
+    "entitlements": [],
+    "icon": {
+      "file": "com.devz.infamous2-54bc7f0f6e5a.png",
+      "tint": "#510202",
+      "width": 180
+    },
+    "minOSVersion": "17.0",
+    "name": "inFAMOUS 2",
+    "privacy": {},
+    "version": "0.1.0"
   }
 }
