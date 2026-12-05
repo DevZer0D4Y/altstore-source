@@ -8,13 +8,45 @@
   "tintColor": "#2F6FEB",
   "sourceURL": "https://devzer0d4y.github.io/altstore-source/apps.json",
   "featuredApps": [
+    "com.devz.infamous2",
     "com.devz.mcxone",
     "com.devz.halo3",
     "com.devz.berserk",
-    "net.oxog.phonebox.deskpanel",
-    "org.nxnative.0100a3f00c536000"
+    "net.oxog.phonebox.deskpanel"
   ],
   "apps": [
+    {
+      "name": "inFAMOUS 2",
+      "bundleIdentifier": "com.devz.infamous2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "localizedDescription": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.\n\nSource code, game-file requirements and instructions: https://github.com/DevZer0D4Y/inFAMOUS2-iOS",
+      "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.infamous2-54bc7f0f6e5a.png",
+      "tintColor": "#510202",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "202612041432",
+          "marketingVersion": "inFAMOUS 2 for iOS 0.1.0",
+          "date": "2026-12-05T12:34:06Z",
+          "localizedDescription": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\n**No game files are included. You need your own copy of the game** (see below).\n\n### What you need\n\n- **inFAMOUS 2, European disc `BCES01143`, version 01.00**, as a folder dump. This IPA only runs that executable.\n- The disc's `EBOOT.BIN` decrypted to `EBOOT.elf` with RPCS3 (`rpcs3 --decrypt PS3_GAME/USRDIR/EBOOT.BIN`, after installing the PS3 firmware in RPCS3).\n- iOS 17 or later, A12 or newer. Tested on an iPhone 16 Pro Max.\n- About 10 GB free with the English dub.\n\n### Install\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Copy the game into the app's Documents (Files → On My iPhone → inFAMOUS 2):\n   - `infamous2/vfs/PS3_GAME/...` (the disc's PS3_GAME folder)\n   - `infamous2/vfs/PS3_GAME/USRDIR/EBOOT.elf` (the decrypted executable)\n3. Open the app. The first start installs the game's HDD data, as on a PS3.\n\n### In this build\n\n- Widescreen that fills the screen (HUD kept at 16:9), switchable\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- Frame rate: Up to 30 or Steady 20 (touch panel)\n- On-screen DualShock with a layout editor and haptic rumble; Bluetooth controllers work\n- Game language follows the device language\n- Shader warm-up and a Metal pipeline archive to cut hitches after the first run\n\n### Known issues\n\n- Gameplay renders about 17–25 fps on an iPhone 16 Pro Max; 30 is reached in menus and movies, not in play.\n- Frame generation is off by default (it flickers on effects); `PS3_FRAMEGEN=1` in `Documents/env.txt` turns it on.\n- No heartbeat rumble on the European disc yet.\n\nLogs: `Documents/logs/latest.log`. Building from source: see the README.",
+          "downloadURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+          "size": 32796293,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-05T12:34:06Z",
+      "versionDescription": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\n**No game files are included. You need your own copy of the game** (see below).\n\n### What you need\n\n- **inFAMOUS 2, European disc `BCES01143`, version 01.00**, as a folder dump. This IPA only runs that executable.\n- The disc's `EBOOT.BIN` decrypted to `EBOOT.elf` with RPCS3 (`rpcs3 --decrypt PS3_GAME/USRDIR/EBOOT.BIN`, after installing the PS3 firmware in RPCS3).\n- iOS 17 or later, A12 or newer. Tested on an iPhone 16 Pro Max.\n- About 10 GB free with the English dub.\n\n### Install\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Copy the game into the app's Documents (Files → On My iPhone → inFAMOUS 2):\n   - `infamous2/vfs/PS3_GAME/...` (the disc's PS3_GAME folder)\n   - `infamous2/vfs/PS3_GAME/USRDIR/EBOOT.elf` (the decrypted executable)\n3. Open the app. The first start installs the game's HDD data, as on a PS3.\n\n### In this build\n\n- Widescreen that fills the screen (HUD kept at 16:9), switchable\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- Frame rate: Up to 30 or Steady 20 (touch panel)\n- On-screen DualShock with a layout editor and haptic rumble; Bluetooth controllers work\n- Game language follows the device language\n- Shader warm-up and a Metal pipeline archive to cut hitches after the first run\n\n### Known issues\n\n- Gameplay renders about 17–25 fps on an iPhone 16 Pro Max; 30 is reached in menus and movies, not in play.\n- Frame generation is off by default (it flickers on effects); `PS3_FRAMEGEN=1` in `Documents/env.txt` turns it on.\n- No heartbeat rumble on the European disc yet.\n\nLogs: `Documents/logs/latest.log`. Building from source: see the README.",
+      "downloadURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+      "size": 32796293
+    },
     {
       "name": "MCXONE",
       "bundleIdentifier": "com.devz.mcxone",
@@ -1525,6 +1557,16 @@
   ],
   "news": [
     {
+      "title": "inFAMOUS 2 inFAMOUS 2 for iOS 0.1.0",
+      "identifier": "release-inFAMOUS2-iOS-v0.1.0",
+      "caption": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no ",
+      "date": "2026-12-05T12:34:06Z",
+      "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/tag/v0.1.0",
+      "appID": "com.devz.infamous2",
+      "notify": false,
+      "tintColor": "#510202"
+    },
+    {
       "title": "MCXONE MCXONE v0.1",
       "identifier": "release-MCXONE-iOS-v0.1",
       "caption": "First public source release. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your o",
@@ -1713,16 +1755,6 @@
       "appID": "com.devz.ssf2t",
       "notify": false,
       "tintColor": "#AF4A58"
-    },
-    {
-      "title": "Tony Hawk’s Pro Skater 2 NativePorts 0.4.6 — Arcade Showtime, iPhone speed and audio",
-      "identifier": "release-NativePorts-v0.4.6",
-      "caption": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip a",
-      "date": "2026-10-19T18:51:27Z",
-      "url": "https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6",
-      "appID": "com.devz.thps2",
-      "notify": false,
-      "tintColor": "#687185"
     }
   ]
 }
