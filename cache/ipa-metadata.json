@@ -1309,5 +1309,26 @@
     "name": "inFAMOUS 2",
     "privacy": {},
     "version": "0.1.0"
+  },
+  "846780250:2026-12-07T18:06:19Z:65859652": {
+    "buildVersion": "2.3.3",
+    "bundleIdentifier": "com.devz.jojoasbr",
+    "cacheVersion": 4,
+    "entitlements": [
+      "com.apple.developer.kernel.increased-memory-limit"
+    ],
+    "icon": {
+      "file": "com.devz.jojoasbr-d922dfa495fc.png",
+      "tint": "#A98870",
+      "width": 152
+    },
+    "minOSVersion": "26.0",
+    "name": "JoJo ASBR",
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "Plays Nintendo Switch 2 controllers over Bluetooth while you hold Sync on one.",
+      "NSLocalNetworkUsageDescription": "Finds other players on this Wi-Fi for local play.",
+      "NSPhotoLibraryAddUsageDescription": "Saves the screenshots you take in the game to your photo library."
+    },
+    "version": "2.3.3"
   }
 }

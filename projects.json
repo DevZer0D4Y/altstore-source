@@ -1,7 +1,31 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-12-07T15:59:23.526949Z",
+  "generated": "2026-12-08T04:56:27.889751Z",
   "projects": [
+    {
+      "repo": "JoJoASBR-iOS",
+      "url": "https://github.com/DevZer0D4Y/JoJoASBR-iOS",
+      "description": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad at 60 fps. Bring your own game; no game files included.",
+      "language": "Objective-C",
+      "topics": [],
+      "fork": false,
+      "parent": null,
+      "created": "2026-12-07T17:55:54Z",
+      "firstRelease": "2026-12-07T17:56:09Z",
+      "latestRelease": {
+        "tag": "v1.0",
+        "name": "JoJo ASBR 1.0",
+        "date": "2026-12-07T17:56:09Z",
+        "url": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/tag/v1.0"
+      },
+      "released": "2026-12-07T17:56:09Z",
+      "app": {
+        "name": "JoJo ASBR",
+        "bundleIdentifier": "com.devz.jojoasbr",
+        "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.jojoasbr-d922dfa495fc.png",
+        "tintColor": "#A98870"
+      }
+    },
     {
       "repo": "inFAMOUS2-iOS",
       "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS",

@@ -8,13 +8,51 @@
   "tintColor": "#2F6FEB",
   "sourceURL": "https://devzer0d4y.github.io/altstore-source/apps.json",
   "featuredApps": [
+    "com.devz.jojoasbr",
     "com.devz.infamous2",
     "com.devz.mcxone",
     "com.devz.halo3",
-    "com.devz.berserk",
-    "net.oxog.phonebox.deskpanel"
+    "com.devz.berserk"
   ],
   "apps": [
+    {
+      "name": "JoJo ASBR",
+      "bundleIdentifier": "com.devz.jojoasbr",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad at 60 fps. Bring your own game;",
+      "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad at 60 fps. Bring your own game; no game files included.\n\nSource code, game-file requirements and instructions: https://github.com/DevZer0D4Y/JoJoASBR-iOS",
+      "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.jojoasbr-d922dfa495fc.png",
+      "tintColor": "#A98870",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.3",
+          "buildVersion": "2.3.3",
+          "marketingVersion": "JoJo ASBR 1.0",
+          "date": "2026-12-07T17:56:09Z",
+          "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.\n\n## Features\n\n- **60 fps** (the Switch runs at 30)\n- **Resolution slider**, 50 % to 100 % of 1080p\n- **Fewer stutters**: effects are prepared before you play\n- **JoJo touch controls** with a fighting-game layout, plus controller support\n- **Controls editor**: move any button, set the opacity; every change saves by itself\n- **Themed launcher**\n- **Your files, when you want**: import the game, the 2.3.3 update and DLC on the phone\n\n**Not tested on an iPhone yet.** On an M1 Mac it held a steady 60 fps at 1080p.\n\n## How to play\n\n**You need**\n- An iPhone with an A17 Pro chip or newer, or an iPad with M1 or newer, on **iOS 26** or later\n- Your own dump of the game (`.nsp`, `.nsz`, `.xci` or `.xcz`) and your console's `prod.keys`\n- The **2.3.3 update**, recommended. The app also accepts the game at 1.0.0, but that is untested\n- About **5 GB free**, besides the dumps\n\n**1. Install the app.** Download `JoJoASBR-iOS.ipa` below and sideload it with ESign, AltStore, SideStore, Sideloadly or similar. Keep **Increased Memory Limit** on.\n\n**2. Copy your files to the phone.** Put the game, the update and `prod.keys` in the Files app.\n\n**3. Import them.** Open the app and, under **Game files**, pick the game, the update and `prod.keys` together. Keep the app open until it is ready.\n\n**4. Tap Play.** You can add the update or DLC later the same way.\n\n**Touch controls:** tap the gear in-game, then **Edit touch controls** to move buttons and set the opacity. Pause the match first.\n\nInstalling a newer version over this one keeps your game files and saves. Deleting the app removes them.",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
+          "size": 65859652,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Plays Nintendo Switch 2 controllers over Bluetooth while you hold Sync on one.",
+          "NSLocalNetworkUsageDescription": "Finds other players on this Wi-Fi for local play.",
+          "NSPhotoLibraryAddUsageDescription": "Saves the screenshots you take in the game to your photo library."
+        }
+      },
+      "version": "2.3.3",
+      "versionDate": "2026-12-07T17:56:09Z",
+      "versionDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.\n\n## Features\n\n- **60 fps** (the Switch runs at 30)\n- **Resolution slider**, 50 % to 100 % of 1080p\n- **Fewer stutters**: effects are prepared before you play\n- **JoJo touch controls** with a fighting-game layout, plus controller support\n- **Controls editor**: move any button, set the opacity; every change saves by itself\n- **Themed launcher**\n- **Your files, when you want**: import the game, the 2.3.3 update and DLC on the phone\n\n**Not tested on an iPhone yet.** On an M1 Mac it held a steady 60 fps at 1080p.\n\n## How to play\n\n**You need**\n- An iPhone with an A17 Pro chip or newer, or an iPad with M1 or newer, on **iOS 26** or later\n- Your own dump of the game (`.nsp`, `.nsz`, `.xci` or `.xcz`) and your console's `prod.keys`\n- The **2.3.3 update**, recommended. The app also accepts the game at 1.0.0, but that is untested\n- About **5 GB free**, besides the dumps\n\n**1. Install the app.** Download `JoJoASBR-iOS.ipa` below and sideload it with ESign, AltStore, SideStore, Sideloadly or similar. Keep **Increased Memory Limit** on.\n\n**2. Copy your files to the phone.** Put the game, the update and `prod.keys` in the Files app.\n\n**3. Import them.** Open the app and, under **Game files**, pick the game, the update and `prod.keys` together. Keep the app open until it is ready.\n\n**4. Tap Play.** You can add the update or DLC later the same way.\n\n**Touch controls:** tap the gear in-game, then **Edit touch controls** to move buttons and set the opacity. Pause the match first.\n\nInstalling a newer version over this one keeps your game files and saves. Deleting the app removes them.",
+      "downloadURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
+      "size": 65859652
+    },
     {
       "name": "inFAMOUS 2",
       "bundleIdentifier": "com.devz.infamous2",
@@ -1557,6 +1595,16 @@
   ],
   "news": [
     {
+      "title": "JoJo ASBR JoJo ASBR 1.0",
+      "identifier": "release-JoJoASBR-iOS-v1.0",
+      "caption": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.",
+      "date": "2026-12-07T17:56:09Z",
+      "url": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/tag/v1.0",
+      "appID": "com.devz.jojoasbr",
+      "notify": false,
+      "tintColor": "#A98870"
+    },
+    {
       "title": "inFAMOUS 2 inFAMOUS 2 for iOS 0.1.0",
       "identifier": "release-inFAMOUS2-iOS-v0.1.0",
       "caption": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no ",
@@ -1745,16 +1793,6 @@
       "appID": "com.devz.slamjam96",
       "notify": false,
       "tintColor": "#4E4A69"
-    },
-    {
-      "title": "Super Street Fighter II Turbo NativePorts 0.4.6 — Arcade Showtime, iPhone speed and audio",
-      "identifier": "release-NativePorts-v0.4.6",
-      "caption": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip a",
-      "date": "2026-10-19T18:51:27Z",
-      "url": "https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6",
-      "appID": "com.devz.ssf2t",
-      "notify": false,
-      "tintColor": "#AF4A58"
     }
   ]
 }
