@@ -1,6 +1,6 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-12-26T15:51:15.412129Z",
+  "generated": "2026-12-26T19:57:28.159430Z",
   "projects": [
     {
       "repo": "JoJoASBR-iOS",
@@ -732,7 +732,7 @@
       "repo": "MCX360-EDITION",
       "url": "https://github.com/DevZer0D4Y/MCX360-EDITION",
       "description": "A recomp (using the RexGlue SDK) of Minecraft Xbox 360 Edition for iOS.",
-      "language": "C++",
+      "language": "Java",
       "topics": [],
       "fork": false,
       "parent": null,
