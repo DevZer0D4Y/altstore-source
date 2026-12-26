@@ -1,6 +1,6 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-12-26T09:29:45.710157Z",
+  "generated": "2026-12-26T15:51:15.412129Z",
   "projects": [
     {
       "repo": "JoJoASBR-iOS",
@@ -739,10 +739,10 @@
       "created": "2026-09-11T07:12:24Z",
       "firstRelease": "2026-09-13T05:51:10Z",
       "latestRelease": {
-        "tag": "R2",
-        "name": "MCX360 Edition 1.1",
-        "date": "2026-09-26T07:36:36Z",
-        "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/tag/R2"
+        "tag": "R3",
+        "name": "MCX360 Edition 2.0",
+        "date": "2026-12-26T15:43:51Z",
+        "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/tag/R3"
       },
       "released": "2026-09-13T05:51:10Z",
       "app": {
