@@ -336,11 +336,21 @@ def best_icon(ipa: zipfile.ZipFile, names: list[str], app: str, info: dict):
 
 # --- Source ------------------------------------------------------------------
 
+def strip_provenance(text: str) -> str:
+    """Drops build-tool provenance that can leak into release notes, such as
+    "... build of pensive-knuth-heuwpx (d89c0ad…)": the "of <namespace>/<slug>
+    (<commit>)" tail a generator leaves behind, so neither the internal project
+    slug nor its commit hash reaches the public source."""
+    text = re.sub(r"(\bbuild)\s+of\s+[\w./-]+\s*\([0-9a-f]{7,40}\)", r"\1", text, flags=re.I)
+    return re.sub(r"[ \t]{2,}", " ", text)
+
+
 def clean_notes(text: str | None) -> str:
     text = (text or "").replace("\r\n", "\n")
     text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)          # images
     text = re.sub(r"<[^>]+>", "", text)                         # HTML tags
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1 (\2)", text)  # links
+    text = strip_provenance(text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
