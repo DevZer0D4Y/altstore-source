@@ -1689,7 +1689,7 @@
     {
       "title": "PhoneBox iOS app (latest build)",
       "identifier": "release-phonebox-iOS-ios-latest",
-      "caption": "Unsigned iOS build. Sign it with your own certificate (.p12 + .mob",
+      "caption": "Unsigned iOS build. Sign it with your own certificate (.p12 + .mobileprovision) in a signer app, then install. PhoneBox-unsigned-noext.ipa l",
       "date": "2026-11-18T11:00:53Z",
       "url": "https://github.com/DevZer0D4Y/phonebox-iOS/releases/tag/ios-latest",
       "appID": "net.oxog.phonebox.deskpanel",
