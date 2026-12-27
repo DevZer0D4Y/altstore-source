@@ -1,7 +1,31 @@
 {
   "owner": "DevZer0D4Y",
-  "generated": "2026-12-27T09:53:20.686195Z",
+  "generated": "2026-12-27T16:49:56.706058Z",
   "projects": [
+    {
+      "repo": "JoJoEoH-iOS",
+      "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+      "description": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "language": "C",
+      "topics": [],
+      "fork": false,
+      "parent": null,
+      "created": "2026-12-27T15:39:07Z",
+      "firstRelease": "2026-12-27T15:39:27Z",
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "name": "JoJo's Bizarre Adventure: Eyes of Heaven for iOS 0.1.0",
+        "date": "2026-12-27T15:39:27Z",
+        "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/tag/v0.1.0"
+      },
+      "released": "2026-12-27T15:39:27Z",
+      "app": {
+        "name": "JoJo Eyes of Heaven",
+        "bundleIdentifier": "com.devz.jojoeoh",
+        "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.jojoeoh-ad0b7dc48502.png",
+        "tintColor": "#B17952"
+      }
+    },
     {
       "repo": "JoJoASBR-iOS",
       "url": "https://github.com/DevZer0D4Y/JoJoASBR-iOS",

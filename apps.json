@@ -8,13 +8,45 @@
   "tintColor": "#2F6FEB",
   "sourceURL": "https://devzer0d4y.github.io/altstore-source/apps.json",
   "featuredApps": [
+    "com.devz.jojoeoh",
     "com.devz.jojoasbr",
     "com.devz.infamous2",
     "com.devz.mcxone",
-    "com.devz.halo3",
-    "com.devz.berserk"
+    "com.devz.halo3"
   ],
   "apps": [
+    {
+      "name": "JoJo Eyes of Heaven",
+      "bundleIdentifier": "com.devz.jojoeoh",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your ",
+      "localizedDescription": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.\n\nSource code, game-file requirements and instructions: https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+      "iconURL": "https://devzer0d4y.github.io/altstore-source/icons/com.devz.jojoeoh-ad0b7dc48502.png",
+      "tintColor": "#B17952",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "14",
+          "marketingVersion": "JoJo's Bizarre Adventure: Eyes of Heaven for iOS 0.1.0",
+          "date": "2026-12-27T15:39:27Z",
+          "localizedDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\n**No game files are included. You need your own copy of the game** (see below).\n\n### What you need\n\n- **The Japanese disc `BLJS10318`, version 1.00**, as a `PS3_GAME` folder or an ISO. This IPA only runs that disc's program.\n- The disc's `EBOOT.BIN` decrypted to `EBOOT.elf` with RPCS3 on a computer: **Utilities › Decrypt PS3 Binaries**. The app has no PS3 keys, so it cannot do this step itself.\n- An iPhone 16 or newer, iOS 17 or later. Older phones may not start it.\n- About 9 GB free.\n\n### Install\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Open the app once, then copy the game in with the Files app (On My iPhone → JoJo Eyes of Heaven):\n   - `jojo/vfs/PS3_GAME/...` (the disc's PS3_GAME folder), or tap **Choose ISO…** in the app\n   - `jojo/EBOOT.elf` (the decrypted program)\n3. Tap **Check again**. The first start installs the game's data, as on a PS3, and takes a few minutes.\n\n### In this build\n\n- 30 fps, as on the PS3\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- JoJo touch controls: move and resize every button, set the opacity\n- Bluetooth controllers\n- ISO import on the phone, including encrypted ISOs with their `.dkey` file\n\n### Known issues\n\n- Tested on one iPhone model so far.\n- Short frame drops can happen the first time a new effect or stage appears, while its shaders are made.\n- The phone gets warm in long sessions.\n- The game is in Japanese only.\n\nLogs: `Documents/logs/latest.log`. Building from source: see the README.",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+          "size": 141070354,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-27T15:39:27Z",
+      "versionDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\n**No game files are included. You need your own copy of the game** (see below).\n\n### What you need\n\n- **The Japanese disc `BLJS10318`, version 1.00**, as a `PS3_GAME` folder or an ISO. This IPA only runs that disc's program.\n- The disc's `EBOOT.BIN` decrypted to `EBOOT.elf` with RPCS3 on a computer: **Utilities › Decrypt PS3 Binaries**. The app has no PS3 keys, so it cannot do this step itself.\n- An iPhone 16 or newer, iOS 17 or later. Older phones may not start it.\n- About 9 GB free.\n\n### Install\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Open the app once, then copy the game in with the Files app (On My iPhone → JoJo Eyes of Heaven):\n   - `jojo/vfs/PS3_GAME/...` (the disc's PS3_GAME folder), or tap **Choose ISO…** in the app\n   - `jojo/EBOOT.elf` (the decrypted program)\n3. Tap **Check again**. The first start installs the game's data, as on a PS3, and takes a few minutes.\n\n### In this build\n\n- 30 fps, as on the PS3\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- JoJo touch controls: move and resize every button, set the opacity\n- Bluetooth controllers\n- ISO import on the phone, including encrypted ISOs with their `.dkey` file\n\n### Known issues\n\n- Tested on one iPhone model so far.\n- Short frame drops can happen the first time a new effect or stage appears, while its shaders are made.\n- The phone gets warm in long sessions.\n- The game is in Japanese only.\n\nLogs: `Documents/logs/latest.log`. Building from source: see the README.",
+      "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+      "size": 141070354
+    },
     {
       "name": "JoJo ASBR",
       "bundleIdentifier": "com.devz.jojoasbr",
@@ -1595,6 +1627,16 @@
   ],
   "news": [
     {
+      "title": "JoJo Eyes of Heaven JoJo's Bizarre Adventure: Eyes of Heaven for iOS 0.1.0",
+      "identifier": "release-JoJoEoH-iOS-v0.1.0",
+      "caption": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, draw",
+      "date": "2026-12-27T15:39:27Z",
+      "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/tag/v0.1.0",
+      "appID": "com.devz.jojoeoh",
+      "notify": false,
+      "tintColor": "#B17952"
+    },
+    {
       "title": "JoJo ASBR JoJo ASBR 1.0",
       "identifier": "release-JoJoASBR-iOS-v1.0",
       "caption": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.",
@@ -1783,16 +1825,6 @@
       "appID": "com.devz.nbashowt",
       "notify": false,
       "tintColor": "#432FAB"
-    },
-    {
-      "title": "Slam’n’Jam 96 NativePorts 0.4.6 — Arcade Showtime, iPhone speed and audio",
-      "identifier": "release-NativePorts-v0.4.6",
-      "caption": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip a",
-      "date": "2026-10-19T18:51:27Z",
-      "url": "https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6",
-      "appID": "com.devz.slamjam96",
-      "notify": false,
-      "tintColor": "#4E4A69"
     }
   ]
 }

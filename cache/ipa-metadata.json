@@ -1330,5 +1330,20 @@
       "NSPhotoLibraryAddUsageDescription": "Saves the screenshots you take in the game to your photo library."
     },
     "version": "2.3.3"
+  },
+  "953000141:2026-12-27T15:39:26Z:141070354": {
+    "buildVersion": "14",
+    "bundleIdentifier": "com.devz.jojoeoh",
+    "cacheVersion": 4,
+    "entitlements": [],
+    "icon": {
+      "file": "com.devz.jojoeoh-ad0b7dc48502.png",
+      "tint": "#B17952",
+      "width": 180
+    },
+    "minOSVersion": "17.0",
+    "name": "JoJo Eyes of Heaven",
+    "privacy": {},
+    "version": "0.1.0"
   }
 }
